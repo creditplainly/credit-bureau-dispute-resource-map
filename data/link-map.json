@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0",
+  "siteOrigin": "https://www.creditplainly.com",
+  "creditPlainlyLinks": [
+    {
+      "path": "/credit-report-disputes/transunion-dispute",
+      "title": "TransUnion dispute guide",
+      "usedIn": ["README.md", "docs/transunion-dispute-notes.md"]
+    },
+    {
+      "path": "/credit-report-disputes/experian-dispute",
+      "title": "Experian dispute guide",
+      "usedIn": ["README.md", "docs/experian-dispute-notes.md"]
+    },
+    {
+      "path": "/credit-report-disputes/equifax-dispute",
+      "title": "Equifax dispute guide",
+      "usedIn": ["README.md", "docs/equifax-dispute-notes.md"]
+    },
+    {
+      "path": "/credit-report-disputes/how-to-dispute-credit-report-errors",
+      "title": "How to dispute credit report errors",
+      "usedIn": ["README.md", "checklists/bureau-dispute-prep-checklist.md"]
+    },
+    {
+      "path": "/credit-report-disputes/dispute-letter-template",
+      "title": "Dispute letter template",
+      "usedIn": ["README.md", "checklists/bureau-dispute-prep-checklist.md"]
+    },
+    {
+      "path": "/resources/credit-dispute-document-checklist",
+      "title": "Credit dispute document checklist",
+      "usedIn": ["README.md", "checklists/bureau-dispute-prep-checklist.md"]
+    }
+  ],
+  "officialSources": [
+    {
+      "id": "cfpb-dispute-errors",
+      "title": "How do I dispute an error on my credit report?",
+      "publisher": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/"
+    },
+    {
+      "id": "ftc-disputing-credit-report-errors",
+      "title": "Disputing errors on your credit reports",
+      "publisher": "Federal Trade Commission",
+      "url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports"
+    },
+    {
+      "id": "annual-credit-report",
+      "title": "Annual Credit Report (official U.S. request site)",
+      "publisher": "AnnualCreditReport.com",
+      "url": "https://www.annualcreditreport.com/"
+    },
+    {
+      "id": "transunion-dispute-your-credit",
+      "title": "Disputes | TransUnion",
+      "publisher": "TransUnion",
+      "url": "https://www.transunion.com/credit-disputes/dispute-your-credit"
+    },
+    {
+      "id": "experian-file-disputes",
+      "title": "Experian — dispute your credit report information",
+      "publisher": "Experian",
+      "url": "https://www.experian.com/disputes/main.html"
+    },
+    {
+      "id": "equifax-dispute-credit-report",
+      "title": "File a dispute on your Equifax credit report",
+      "publisher": "Equifax",
+      "url": "https://www.equifax.com/personal/credit-report-services/credit-dispute/"
+    }
+  ]
+}

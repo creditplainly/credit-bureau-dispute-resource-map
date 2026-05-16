@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0",
+  "lastReviewed": "2026-05-16",
+  "disclaimer": "Educational reference only. Bureau processes and URLs can change. Confirm current steps on each bureau's official site.",
+  "bureaus": [
+    {
+      "id": "transunion",
+      "name": "TransUnion",
+      "officialDisputeHub": "https://www.transunion.com/credit-disputes/dispute-your-credit",
+      "mailOrPhoneInfoPage": "https://www.transunion.com/credit-disputes/dispute-your-credit/mail-or-phone",
+      "creditPlainlyGuide": "/credit-report-disputes/transunion-dispute",
+      "disputePaths": ["online", "mail", "phone"],
+      "notes": "Use the official hub for current online, mail, and phone instructions. Do not rely on third-party phone lists."
+    },
+    {
+      "id": "experian",
+      "name": "Experian",
+      "officialDisputeHub": "https://www.experian.com/disputes/main.html",
+      "creditPlainlyGuide": "/credit-report-disputes/experian-dispute",
+      "disputePaths": ["online", "mail"],
+      "notes": "Experian publishes dispute options on its official disputes page. Confirm mail addresses there before sending documents."
+    },
+    {
+      "id": "equifax",
+      "name": "Equifax",
+      "officialDisputeHub": "https://www.equifax.com/personal/credit-report-services/credit-dispute/",
+      "contactHub": "https://www.equifax.com/personal/contact-us/",
+      "creditPlainlyGuide": "/credit-report-disputes/equifax-dispute",
+      "disputePaths": ["online", "mail", "phone"],
+      "notes": "Use the dispute portal for filing. Use the contact hub for current mail and phone details."
+    }
+  ],
+  "crossBureauReminders": [
+    "Dispute with each bureau that reports the error. Corrections at one bureau do not automatically update the others.",
+    "Keep copies of everything you submit and any confirmation numbers or emails.",
+    "A dispute asks the bureau to investigate; it does not guarantee removal or a score change.",
+    "Accurate negative information generally cannot be removed simply because it hurts your score."
+  ],
+  "supportingOfficialSources": [
+    {
+      "id": "cfpb-dispute-errors",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/"
+    },
+    {
+      "id": "ftc-disputing-credit-report-errors",
+      "url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports"
+    },
+    {
+      "id": "annual-credit-report",
+      "url": "https://www.annualcreditreport.com/"
+    }
+  ]
+}
